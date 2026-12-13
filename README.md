@@ -55,4 +55,4 @@ npm run preview
 Incluye `vercel.json` y `public/_redirects` para que las rutas funcionen al recargar en Vercel o Netlify.
 
 - **Producción**: _(pega aquí el enlace)_
-- **Repositorio**: _(pega aquí el enlace)_
+- **Repositorio**: https://github.com/SukeLemus/jsonplaceholder-react
